@@ -6,7 +6,7 @@
     <a href="https://linkedin.com/in/SEU_LINKEDIN" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="mailto:seu-email@exemplo.com">
+    <a href="mailto:silassouzainfo@gmail.com">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <img src="https://img.shields.io/badge/Rio%20de%20Janeiro-BR-009739?style=for-the-badge&logo=google-maps&logoColor=white" alt="Localização" />
@@ -62,15 +62,15 @@ Atualmente foco em unir minha vivência prática de suporte e administração de
 
 | Projeto | Descrição | Stack |
 | :--- | :--- | :--- |
-| **[NetDesk IT Inventory](https://github.com/SEU_USUARIO/netdesk-inventory)** | Plataforma web para inventário de ativos de TI, controle de manutenções e abertura de chamados internos com autenticação JWT e dashboard em tempo real. | React • TypeScript • Node.js • PostgreSQL |
-| **[AutoOps Monitor](https://github.com/SEU_USUARIO/autoops-monitor)** | API REST e agente leve para monitoramento de serviços Linux/Windows, checagem de portas/VPN e disparo automático de alertas via webhook. | Python • FastAPI • Docker • Linux |
-| **[Jarvis Local Assistant](https://github.com/SEU_USUARIO/jarvis-local-assistant)** | Assistente de automação desktop com comandos de voz para abrir aplicações, executar rotinas do sistema e agilizar tarefas repetitivas de suporte técnico. | Python • Automação • Linux/Windows |
+| **[NetDesk IT Inventory](https://github.com/silasinfo/netdesk-inventory)** | Plataforma web para inventário de ativos de TI, controle de manutenções e abertura de chamados internos com autenticação JWT e dashboard em tempo real. | React • TypeScript • Node.js • PostgreSQL |
+| **[AutoOps Monitor](https://github.com/silasinfo/autoops-monitor)** | API REST e agente leve para monitoramento de serviços Linux/Windows, checagem de portas/VPN e disparo automático de alertas via webhook. | Python • FastAPI • Docker • Linux |
+| **[Jarvis Local Assistant](https://github.com/silasinfo/jarvis-local-assistant)** | Assistente de automação desktop com comandos de voz para abrir aplicações, executar rotinas do sistema e agilizar tarefas repetitivas de suporte técnico. | Python • Automação • Linux/Windows |
 
 ---
 
 ### 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=silasinfo&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=silasinfo&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
